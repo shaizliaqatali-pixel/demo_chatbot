@@ -1,0 +1,12 @@
+fastapi[standard]
+uvicorn
+langchain
+langgraph
+langchain-groq
+langchain-huggingface
+psycopg[binary]
+pgvector
+python-dotenv
+langchain_text_splitters
+sentence-transformers
+streamlit
